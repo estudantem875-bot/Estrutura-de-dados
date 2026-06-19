@@ -13,18 +13,18 @@ public class StackWithArrays<T> {
     }
 
     public void empilhar(T valor) {
-        if (topo == elemento.length - 1) {
-            throw new RuntimeException("Pilha cheia");
-        }
         //aqui ja vai dobrar se tiver cheia
-        if(estaCheia())DobrarTamanho();
+        if(estaCheia())DobrarTamanho();//dobrartamanho;
+        if (topo == elemento.length - 1) {
+            throw new RuntimeException("Pilha cheia4");
+        }
         topo++;
         elemento[topo] = valor;
     }
 
     public T removerTopo() {
         if (topo == -1) {
-            throw new RuntimeException("Pilha vazia");
+            throw new RuntimeException("Pilha vazia1");
         }
         return elemento[topo--];
     }
@@ -47,7 +47,6 @@ public class StackWithArrays<T> {
     }
 
     public boolean estaCheia() {
-        System.out.println("Pilha cheia");
         return topo == elemento.length - 1;
     }
 
